@@ -49,12 +49,17 @@
 
 ## Possible Future Improvements
 
-- Interactive trend charts (e.g., 7-day / 30-day glucose curves and time-slot averages).
-- Personalized target glucose ranges with visual in-range/high/low indicators.
-- Export readings and monthly reports to CSV or printable PDF summaries for doctor visits.
-- Reading notes/tags (e.g., meal details, medication, exercise).
-- Pagination, date-range filtering, and search in Reading History.
-- Password reset flow, email verification, and refresh tokens using HttpOnly cookies.
-- API rate limiting and stricter request security headers (e.g., `helmet`).
-- Automated integration test suite using a dedicated test PostgreSQL database.
-- Multi-unit toggle (`mg/dL` and `mmol/L`) and per-user timezone preferences.
+- Personalized glucose target ranges with visual in-range/high/low indicators.
+- Advanced glucose analytics with weekly/monthly trend comparisons and time-slot analysis.
+- Export readings and reports to CSV or printable PDF summaries for doctor visits.
+- Meal, nutrition, exercise, and medication tracking with notes and tags.
+- Smart reminders for glucose measurements and medication schedules.
+- AI-powered weekly glucose summaries and personalized health insights.
+- Secure doctor/caregiver access with permission-based report sharing.
+- Integration with compatible glucose meters, CGM devices, and wearable technologies.
+- Email verification and refresh-token authentication using HttpOnly cookies.
+- Enhanced API security using Helmet and improved rate limiting.
+- Automated integration and end-to-end testing using a dedicated PostgreSQL test database.
+- Multi-unit toggle (mg/dL and mmol/L) and per-user timezone preferences.
+- Dark mode, accessibility improvements, and customizable dashboard settings.
+- Secure data backup, export, and recovery options.
