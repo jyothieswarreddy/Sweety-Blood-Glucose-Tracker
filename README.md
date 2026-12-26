@@ -357,13 +357,13 @@ See [NOTES.md](NOTES.md) for detailed assumptions, implemented features, known l
 ## Application Screenshots
 
 ### Dashboard
-![Dashboard](docs/screenshots/dashboard.png)
+![Dashboard](screenshots/dashboard.png)
 
 ### Reading History
-![History](docs/screenshotss/history.png)
+![History](screenshotss/history.png)
 
 ### Monthly Reports
-![Reports](docs/screenshots/reports.png)
+![Reports](screenshots/reports.png)
 
 ### Profile
-![Profile](docs/screenshots/profile.png)
+![Profile](screenshots/profile.png)
