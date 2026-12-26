@@ -351,19 +351,3 @@ All report endpoints accept `?date=YYYY-MM-DD`. When no readings match, they ret
 ## Known Assumptions & Future Improvements
 
 See [NOTES.md](NOTES.md) for detailed assumptions, implemented features, known limitations, and suggested future enhancements.
-
-
-
-## Application Screenshots
-
-### Dashboard
-![Dashboard](screenshots/dashboard.png)
-
-### Reading History
-![History](screenshotss/history.png)
-
-### Monthly Reports
-![Reports](screenshots/reports.png)
-
-### Profile
-![Profile](screenshots/profile.png)
